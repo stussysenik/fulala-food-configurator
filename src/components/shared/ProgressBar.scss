@@ -1,0 +1,25 @@
+@layer components {
+  .progress-bar {
+    display: flex;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-lg);
+
+    &__step {
+      flex: 1;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-align: center;
+      border-radius: var(--radius-pill);
+      background: var(--color-border);
+      color: var(--color-text-muted);
+      transition: background var(--spring-duration) var(--ease-out),
+                  color var(--spring-duration) var(--ease-out);
+
+      &--active {
+        background: var(--color-bubblegum);
+        color: var(--color-surface);
+      }
+    }
+  }
+}

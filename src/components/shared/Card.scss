@@ -1,0 +1,25 @@
+@layer components {
+  .card {
+    display: block;
+    width: 100%;
+    padding: var(--space-sm);
+    background: var(--color-surface);
+    border: var(--border-thick);
+    border-radius: var(--radius-md);
+    text-align: left;
+    color: var(--color-text);
+    transition: transform var(--spring-duration) var(--spring-bounce),
+                border-color var(--spring-duration) var(--ease-out),
+                box-shadow var(--spring-duration) var(--ease-out);
+
+    &:hover {
+      transform: scale(1.02);
+      border-color: var(--color-border-glow);
+      box-shadow: var(--shadow-soft);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}

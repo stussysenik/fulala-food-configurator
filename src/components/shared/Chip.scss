@@ -1,0 +1,28 @@
+@layer components {
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-2xs) var(--space-xs);
+    font-size: var(--text-xs);
+    font-weight: 700;
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface-raised);
+    color: var(--color-text-muted);
+    transition: all var(--spring-duration) var(--spring-bounce);
+
+    &:hover {
+      border-color: var(--color-pink);
+      color: var(--color-text);
+      transform: scale(1.05);
+    }
+
+    &--selected {
+      background: var(--color-pink);
+      border-color: var(--color-pink);
+      color: var(--color-text);
+      box-shadow: var(--shadow-glow-pink);
+      animation: bounce var(--spring-duration) var(--spring-bounce);
+    }
+  }
+}
