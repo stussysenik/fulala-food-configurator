@@ -1,0 +1,89 @@
+@layer components {
+  .item-select {
+    animation: fade-slide-in 0.5s var(--ease-out) both;
+
+    &__header {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    &__back {
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-pill);
+      background: var(--color-surface);
+      transition: transform var(--spring-duration) var(--spring-bounce);
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    &__title {
+      font-size: var(--text-xl);
+      font-weight: 800;
+    }
+
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    &__card-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    &__top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    &__name-row {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+
+    &__name {
+      font-size: var(--text-base);
+      font-weight: 700;
+    }
+
+    &__chinese {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+
+    &__badges {
+      display: flex;
+      gap: var(--space-xs);
+    }
+
+    &__desc {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      line-height: 1.4;
+    }
+
+    &__price {
+      font-size: var(--text-base);
+      font-weight: 700;
+      color: var(--color-price);
+    }
+
+    &__empty {
+      font-size: var(--text-base);
+      color: var(--color-text-muted);
+      text-align: center;
+      padding: var(--space-xl);
+    }
+  }
+}

@@ -1,0 +1,41 @@
+@layer components {
+  .category-select {
+    animation: fade-slide-in 0.5s var(--ease-out) both;
+
+    &__title {
+      font-size: var(--text-2xl);
+      font-weight: 800;
+      margin-bottom: var(--space-lg);
+      color: var(--color-text);
+    }
+
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+      gap: var(--space-md);
+    }
+
+    &__card-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    &__name {
+      font-size: var(--text-lg);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    &__local {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+
+    &__count {
+      font-size: var(--text-xs);
+      color: var(--color-bubblegum);
+      font-weight: 600;
+    }
+  }
+}

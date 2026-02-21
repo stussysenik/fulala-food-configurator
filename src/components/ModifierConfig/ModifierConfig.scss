@@ -1,0 +1,70 @@
+@layer components {
+  .modifier-config {
+    animation: fade-slide-in 0.5s var(--ease-out) both;
+
+    &__header {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    &__back {
+      padding: var(--space-xs) var(--space-sm);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-pill);
+      background: var(--color-surface);
+      transition: transform var(--spring-duration) var(--spring-bounce);
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    &__title {
+      font-size: var(--text-xl);
+      font-weight: 800;
+    }
+
+    &__group {
+      margin-bottom: var(--space-md);
+    }
+
+    &__label {
+      font-size: var(--text-base);
+      font-weight: 700;
+      margin-bottom: var(--space-sm);
+      color: var(--color-text);
+    }
+
+    &__chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    &__confirm {
+      display: block;
+      width: 100%;
+      margin-top: var(--space-lg);
+      padding: var(--space-sm) var(--space-md);
+      font-size: var(--text-base);
+      font-weight: 700;
+      background: var(--color-bubblegum);
+      color: var(--color-surface);
+      border: none;
+      border-radius: var(--radius-squishy);
+      transition: transform var(--spring-duration) var(--spring-bounce);
+
+      &:hover {
+        transform: scale(1.03);
+      }
+
+      &:active {
+        transform: scale(0.97);
+      }
+    }
+  }
+}
