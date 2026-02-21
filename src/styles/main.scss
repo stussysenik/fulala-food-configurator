@@ -1,0 +1,18 @@
+@use 'layers';
+@use 'tokens';
+@use 'reset';
+@use 'animations';
+
+@layer tokens {
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  #app {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: var(--space-md);
+    padding-top: var(--space-sm);
+  }
+}
