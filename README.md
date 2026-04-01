@@ -2,6 +2,9 @@
 
 # Fulala Food Configurator
 
+![Demo](demo.gif)
+
+
 Visual radial food configurator for fulala.cz — Pixi.js + TypeScript + SCSS. Prototype.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
